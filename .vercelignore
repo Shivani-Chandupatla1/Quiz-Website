@@ -1,0 +1,12 @@
+# Files Vercel should never upload (same idea as .gitignore).
+**/node_modules
+**/.venv
+**/venv
+**/__pycache__
+*.pyc
+*.db
+*.db-journal
+frontend/dist
+.env
+**/.env
+tempCodeRunnerFile.*

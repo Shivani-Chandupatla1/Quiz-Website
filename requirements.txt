@@ -1,0 +1,5 @@
+# Python packages for the backend. Vercel installs this file; locally,
+# backend/requirements.txt points here.
+Flask>=3.0
+python-dotenv>=1.0
+psycopg[binary]>=3.2   # Postgres driver, used when DATABASE_URL is set
